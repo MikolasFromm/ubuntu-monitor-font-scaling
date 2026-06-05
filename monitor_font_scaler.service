@@ -1,0 +1,10 @@
+[Unit]
+Description=Adjust GNOME font scaling on monitor changes
+
+[Service]
+ExecStart=%h/.local/bin/monitor_watchdog.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
